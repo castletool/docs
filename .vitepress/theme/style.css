@@ -1,0 +1,30 @@
+/* Tailwind without preflight, so it doesn't fight VitePress's own base styles. */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@source './components';
+@source '../../src';
+
+/* Accent: hsl(263, 87%, 56%) */
+:root {
+  --ct-accent-h: 263;
+  --vp-c-brand-1: hsl(var(--ct-accent-h) 87% 60%);
+  --vp-c-brand-2: hsl(var(--ct-accent-h) 87% 56%);
+  --vp-c-brand-3: hsl(var(--ct-accent-h) 87% 48%);
+  --vp-c-brand-soft: hsl(var(--ct-accent-h) 87% 56% / 0.16);
+
+  --vp-c-bg: #0c0a12;
+  --vp-c-bg-alt: #110e19;
+  --vp-c-bg-elv: #181423;
+  --vp-c-bg-soft: #151120;
+
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+  --vp-button-brand-bg: var(--vp-c-brand-3);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-bg: var(--vp-c-brand-1);
+  --vp-button-brand-text: #fff;
+}
+
+.VPFeature {
+  border: 1px solid var(--vp-c-divider);
+}
