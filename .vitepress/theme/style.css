@@ -7,11 +7,12 @@
 
 /* Accent: hsl(263, 87%, 56%) */
 :root {
-  --ct-accent-h: 263;
-  --vp-c-brand-1: hsl(var(--ct-accent-h) 87% 60%);
-  --vp-c-brand-2: hsl(var(--ct-accent-h) 87% 56%);
-  --vp-c-brand-3: hsl(var(--ct-accent-h) 87% 48%);
-  --vp-c-brand-soft: hsl(var(--ct-accent-h) 87% 56% / 0.16);
+  --ct-accent-h: 260;
+  --vp-c-brand-1: hsl(var(--ct-accent-h) 100% 75%);
+  --vp-c-brand-2: hsl(var(--ct-accent-h) 100% 71%);
+  --vp-c-brand-3: hsl(var(--ct-accent-h) 100% 63%);
+  --vp-c-brand-soft: hsl(var(--ct-accent-h) 100% 71% / 0.16);
+
 
   --vp-c-bg: #0c0a12;
   --vp-c-bg-alt: #110e19;
