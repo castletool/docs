@@ -4,33 +4,41 @@ title: Audio
 
 # Audio
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+The **Audio** tab gives a blueprint a **sound** that Castle plays. It lists the sound files the blueprint already has, in order, and lets you upload more.
 
-## Adding audio
+## Uploading a sound
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+1. Open a blueprint and choose the **Audio** tab.
+2. Press **Upload** and pick an audio file (or an archive of audio files).
+3. In the **Import sound** window, choose a **speed up** setting and press **Import**.
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+You must be signed in and online: sound is uploaded to Castle.
 
-<Screenshot caption="Audio: lorem ipsum dolor sit amet." />
+Castletool converts your file to MP3 in the browser, so `.mp3`, `.wav`, `.ogg`, `.oga`, `.m4a`, `.flac` and `.aac` files all work. If your browser cannot encode MP3, only `.mp3` files can be used.
 
-## Extracting audio from video
+## Long sounds
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Castletool splits audio into **30-second segments**, so a sound can be as long as you like even though Castle limits how long a single sound can be. The Audio tab lists each segment.
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+## Speed up
 
-::: tip
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-:::
+Long sounds need many segments. **Speed up** reduces that by packing more sound into each one:
 
-## Length and size limits
+| Setting | Effect |
+| --- | --- |
+| **1x** | No change. |
+| **2x, 4x, 8x, 16x** | The sound is sped up, then played back at 1/2, 1/4, 1/8 or 1/16 speed. Each segment holds that many times more of the original. |
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+Speeding up drops samples, which makes the sound lo-fi ("bit-crushed"). The higher the setting, the rougher it sounds.
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+## Several files at once
 
-::: warning
-Ut enim ad minim veniam, quis nostrud exercitation ullamco.
-:::
+You can pick several audio files (or an archive that holds several). The first file goes into the blueprint you are in. Each of the others becomes a **new blueprint** on the card, named after its file.
 
+## Sound from video
+
+Importing a video with its soundtrack uploads that sound to the blueprint. See [Images and animations](/guide/images#video).
+
+## Music to Sound
+
+You can also turn MIDI music into a sound. See [Music and MIDI](/guide/music#music-to-sound).

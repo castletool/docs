@@ -4,31 +4,30 @@ title: Browser notes
 
 # Browser notes
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Castletool Web runs entirely in your browser. A few features depend on what your browser can do.
 
-## Supported browsers
+| Feature | What you need |
+| --- | --- |
+| Animated WebP and APNG | A browser with `ImageDecoder`: Chrome, Edge or Safari 17 and newer. Animated GIFs work everywhere. |
+| HEIC / HEIF pictures | A browser that can open them, most notably Safari. |
+| Video sound | A browser that can decode the video's audio format. |
+| Audio to MP3 | A browser with Web Audio. Without it, only `.mp3` files can be uploaded. |
+| Video preview | An internet connection. The preview player is loaded from the web. |
+| Sign in with Castle | Pop-ups allowed, or use the **Open Castle sign-in** button Castletool shows. |
+| Archives | `.zip`, `.tar` and `.tar.gz`. Not `.tar.bz2` or `.tar.xz`. |
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+## Video frame rate
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Castletool measures a video's frame rate by playing it briefly. Very short clips can give a rough number; you can set **Output FPS** yourself.
 
-## Image formats
+## Audio and video are re-encoded
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Sound is re-encoded to MP3 in your browser, in 30-second segments. Video is decoded to frames in your browser. This is all local, but it uses memory and processor time, so very large files can be slow on phones.
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+## Android
 
-::: tip
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-:::
+If Android restarts the browser tab while a file picker is open, the picker's result is lost. Open the editor again and choose the file again. See [Troubleshooting](/reference/troubleshooting).
 
-## Archives
+## Where your data lives
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
-
-::: warning
-Ut enim ad minim veniam, quis nostrud exercitation ullamco.
-:::
-
+Decks you clone, and any unsaved changes, are stored in your browser's storage on this device. Clearing your browser's site data for Castletool removes them (anything saved to Castle is safe).

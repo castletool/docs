@@ -4,31 +4,40 @@ title: Saving to Castle
 
 # Saving to Castle
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+Castletool works in two stages:
+
+1. **On your device.** Every change you make is kept in your browser as soon as you make it.
+2. **On Castle.** Your changes only reach Castle when you press **Save** in the card bar.
 
 ## Saving a card
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Saving is **per card**. Press **Save** (top right of the card bar) to upload the card you have open. The button is greyed out when the card has no unsaved changes, and shows a spinner while saving.
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Castletool uploads the card's scene and updates the deck. The deck's title and visibility stay as they are, and a new cover image you picked is applied at this point. Saving needs a connection and a signed-in account.
 
-## Storage limits
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-
-::: tip
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-:::
-
-## Troubleshooting
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+If the card is bigger than Castle's limit, saving stops with an error. See [Project size and compression](/guide/size-and-compression).
 
 ::: warning
-Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+Text layers and Media layers from the art editor are permanently turned into paint when you save. See [Art editor](/guide/art-editor#layer-types).
 :::
 
+## Unsaved changes
+
+A card with unsaved changes asks **Save Changes?** when you leave it, with **Save** and **Discard**. Decks with unsaved cards are never overwritten by opening them again.
+
+**Discard** puts the card back to how it was when you last saved it or downloaded it. It cannot be undone.
+
+## Undo and redo
+
+Use the undo and redo buttons in the card bar to step through your changes. History is cleared after saving or discarding.
+
+## When saving fails
+
+| Message or symptom | What to do |
+| --- | --- |
+| *No Wi-Fi.* | Reconnect and press Save again. Your work is still on your device. |
+| Over Castle's 50 MB upload limit | Remove media or use [compression](/guide/size-and-compression). |
+| The card "already belongs to deck…" | The card is in a different deck than Castletool expects. Re-clone the deck. |
+| The deck has no deck ID | Clone the deck from Castle first. |
+
+See [Troubleshooting](/reference/troubleshooting) for more.

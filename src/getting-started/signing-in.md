@@ -4,33 +4,34 @@ title: Signing in
 
 # Signing in
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+You have to sign in before you can use anything else in Castletool Web. The first time you open the app you see a welcome screen with the sign-in options. Later you can sign in or out from **Profile** (the round avatar button on the Decks screen).
 
-## Sign in with your Castle account
+## Username and password
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+1. Type your Castle **username or email**.
+2. Type your **password**. The eye icon shows or hides it.
+3. Press **Sign in**.
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+While Castletool is talking to Castle a **Cancel** button appears under the Sign in button.
 
-<Screenshot caption="Signing in: lorem ipsum dolor sit amet." />
+## Sign in with Castle
+
+Accounts that were created with Google (or another method) have no password. For those, press **Sign in with Castle**.
+
+1. Castletool opens Castle's own sign-in page in a new browser tab.
+2. Finish signing in on that tab.
+3. Go back to Castletool. It notices that you finished and signs you in by itself.
+
+If your browser blocks the new tab, Castletool shows an **Open Castle sign-in** button (and a **Copy link** button) so you can open the page yourself. Allowing pop-ups for the site skips this step next time. Press **Cancel** to stop waiting.
 
 ## Staying signed in
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+Your sign-in is remembered in this browser, so you do not have to sign in again each visit. **Sign out** (Profile → under your name) forgets it. Decks you already cloned stay on your device after signing out.
 
 ::: tip
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Use a browser profile you trust. Anyone who can open Castletool in your browser while you are signed in can act as you on Castle.
 :::
 
-## Signing out
+## Blocked accounts
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
-
-::: warning
-Ut enim ad minim veniam, quis nostrud exercitation ullamco.
-:::
-
+If an account has been blocked from Castletool Web, the app shows an "Account blocked" screen with only a **Sign out** button. If you think that is a mistake, use the Requests page linked at the bottom of the Profile screen.
