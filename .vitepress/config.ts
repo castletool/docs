@@ -10,7 +10,7 @@ export default defineConfig({
   srcDir: 'src',
   outDir: 'docs',
   // https://castletool.github.io/docs/
-  base: '/docs/',
+  base: '/',
 
   appearance: 'force-dark',
   lastUpdated: true,
